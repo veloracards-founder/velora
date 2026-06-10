@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import Link from "next/link";
+import { API_BASE } from "@/lib/api";
 
 interface Transaction {
   txnId: string;
@@ -63,7 +64,7 @@ export default function ConsolePage() {
   const fetchUserData = async () => {
     try {
       // Fetch user profile to get wallet balance, profile type, and SIPs
-      const userRes = await fetch("http://localhost:3001/api/users/user123");
+      const userRes = await fetch(`${API_BASE}/api/users/user123`);
       if (userRes.ok) {
         const userData = await userRes.json();
         setWalletBalance(userData.walletBalance);
@@ -72,7 +73,7 @@ export default function ConsolePage() {
       }
 
       // Fetch all properties to get accurate pricing details
-      const propRes = await fetch("http://localhost:3001/api/properties");
+      const propRes = await fetch(`${API_BASE}/api/properties`);
       if (propRes.ok) {
         const propData = await propRes.json();
         const propMap: Record<string, Property> = {};
@@ -190,7 +191,7 @@ export default function ConsolePage() {
     setProfileType(nextType);
 
     try {
-      const res = await fetch("http://localhost:3001/api/users/user123/profile-type", {
+      const res = await fetch(`${API_BASE}/api/users/user123/profile-type`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ profileType: nextType })
@@ -251,7 +252,7 @@ export default function ConsolePage() {
     setSellStatus("matching");
 
     try {
-      const sellRes = await fetch("http://localhost:3001/api/secondary/sell", {
+      const sellRes = await fetch(`${API_BASE}/api/secondary/sell`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -274,7 +275,7 @@ export default function ConsolePage() {
 
       // Simulate buyer match T+2 settlement instantly after 2 seconds
       setTimeout(async () => {
-        const matchRes = await fetch(`http://localhost:3001/api/secondary/match/${offerId}`, {
+        const matchRes = await fetch(`${API_BASE}/api/secondary/match/${offerId}`, {
           method: "POST"
         });
 

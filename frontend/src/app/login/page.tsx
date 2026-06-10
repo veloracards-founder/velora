@@ -9,6 +9,7 @@ import {
   ArrowRight, Eye, EyeOff, ChevronRight, Building2
 } from "lucide-react";
 import Link from "next/link";
+import { API_BASE } from "@/lib/api";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -100,7 +101,7 @@ export default function LoginPage() {
     setAdminError("");
     setAdminLoading(true);
     try {
-      const res = await fetch("http://localhost:3001/api/admin/login", {
+      const res = await fetch(`${API_BASE}/api/admin/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ employeeId, pin, token2fa })

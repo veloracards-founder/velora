@@ -10,6 +10,7 @@ import { Slider } from "@/components/ui/slider";
 import { RoiCalculator } from "@/components/roi-calculator";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import { API_BASE } from "@/lib/api";
 
 interface Property {
   id: string;
@@ -47,7 +48,7 @@ export default function DiscoveryPage() {
   useEffect(() => {
     async function fetchProperties() {
       try {
-        const res = await fetch("http://localhost:3001/api/properties");
+        const res = await fetch(`${API_BASE}/api/properties`);
         if (res.ok) {
           const data = await res.json();
           setProperties(data);
@@ -136,7 +137,7 @@ export default function DiscoveryPage() {
     const basketName = selectedBasket === "b1" ? "Luxury Residential Baskets" : "High-Growth Prime Baskets";
     
     try {
-      const res = await fetch("http://localhost:3001/api/users/user123/sip", {
+      const res = await fetch(`${API_BASE}/api/users/user123/sip`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

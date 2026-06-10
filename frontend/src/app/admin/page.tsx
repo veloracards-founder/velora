@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
 import Link from "next/link";
+import { API_BASE } from "@/lib/api";
 
 interface Property {
   id: string;
@@ -99,28 +100,28 @@ export default function AdminPage() {
   const loadData = async () => {
     try {
       // 1. Fetch properties
-      const propRes = await fetch("http://localhost:3001/api/properties");
+      const propRes = await fetch(`${API_BASE}/api/properties`);
       if (propRes.ok) {
         const data = await propRes.json();
         setProperties(data);
       }
 
       // 2. Fetch escrow approval queue
-      const escRes = await fetch("http://localhost:3001/api/admin/escrows");
+      const escRes = await fetch(`${API_BASE}/api/admin/escrows`);
       if (escRes.ok) {
         const escData = await escRes.json();
         setEscrowItems(escData);
       }
 
       // 3. Fetch analytics board
-      const analyticsRes = await fetch("http://localhost:3001/api/admin/analytics");
+      const analyticsRes = await fetch(`${API_BASE}/api/admin/analytics`);
       if (analyticsRes.ok) {
         const analyticsData = await analyticsRes.json();
         setAnalytics(analyticsData);
       }
 
       // 4. Fetch audit trails
-      const logsRes = await fetch(`http://localhost:3001/api/admin/audit-logs?query=${logSearchQuery}`);
+      const logsRes = await fetch(`${API_BASE}/api/admin/audit-logs?query=${logSearchQuery}`);
       if (logsRes.ok) {
         const logsData = await logsRes.json();
         setAuditLogs(logsData);
@@ -159,7 +160,7 @@ export default function AdminPage() {
     setFormSuccess(false);
 
     try {
-      const res = await fetch("http://localhost:3001/api/admin/properties", {
+      const res = await fetch(`${API_BASE}/api/admin/properties`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -196,7 +197,7 @@ export default function AdminPage() {
     setPriceSuccess(false);
 
     try {
-      const res = await fetch("http://localhost:3001/api/admin/properties/update-price", {
+      const res = await fetch(`${API_BASE}/api/admin/properties/update-price`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -223,7 +224,7 @@ export default function AdminPage() {
     setPayoutSuccess(false);
 
     try {
-      const res = await fetch("http://localhost:3001/api/admin/payout", {
+      const res = await fetch(`${API_BASE}/api/admin/payout`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -246,7 +247,7 @@ export default function AdminPage() {
   // Reconcile and approve pending subscription escrows dynamically
   const clearEscrowQueue = async (txnId: string, status: "APPROVED" | "REJECTED") => {
     try {
-      const res = await fetch("http://localhost:3001/api/admin/escrow/clear", {
+      const res = await fetch(`${API_BASE}/api/admin/escrow/clear`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ txnId, status })

@@ -11,6 +11,7 @@ import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContai
 import { CheckoutDrawer } from "@/components/checkout-drawer";
 import { AreaAppreciationChart } from "@/components/area-appreciation-chart";
 import { BuilderTrackRecordChart } from "@/components/builder-track-record-chart";
+import { API_BASE } from "@/lib/api";
 
 // Mock fallbacks
 const propertiesDB: Record<string, any> = {
@@ -117,7 +118,7 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
     async function fetchProperty() {
       if (!resolvedParams.id) return;
       try {
-        const res = await fetch(`http://localhost:3001/api/properties/${resolvedParams.id}`);
+        const res = await fetch(`${API_BASE}/api/properties/${resolvedParams.id}`);
         if (res.ok) {
           const apiData = await res.json();
           if (!apiData.history) {

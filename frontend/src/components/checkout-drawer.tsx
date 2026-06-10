@@ -14,6 +14,7 @@ import {
 } from "@/components/ui/drawer";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { API_BASE } from "@/lib/api";
 
 interface CheckoutDrawerProps {
   propertyId: string;
@@ -98,7 +99,7 @@ export function CheckoutDrawer({ propertyId, propertyName, developer, minInvestm
     setErrorMessage("");
 
     try {
-      const response = await fetch("http://localhost:3001/api/escrow/initiate", {
+      const response = await fetch(`${API_BASE}/api/escrow/initiate`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

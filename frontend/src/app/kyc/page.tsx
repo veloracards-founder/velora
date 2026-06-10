@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ShieldCheck, UserCheck, FileText, Camera, CreditCard, Loader2, CheckCircle2, ArrowRight } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import { API_BASE } from "@/lib/api";
 
 export default function KycPage() {
   const router = useRouter();
@@ -49,7 +50,7 @@ export default function KycPage() {
     
     // Call the API to sync with backend db
     try {
-      const response = await fetch("http://localhost:3001/api/users/user123/kyc", {
+      const response = await fetch(`${API_BASE}/api/users/user123/kyc`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
