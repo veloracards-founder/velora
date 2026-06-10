@@ -1,0 +1,284 @@
+{
+  "communities": {
+    "0": [
+      "drawer_cn",
+      "drawer_drawer",
+      "drawer_drawerclose",
+      "drawer_drawerdescription",
+      "drawer_draweroverlay",
+      "drawer_drawerportal",
+      "drawer_drawertitle",
+      "drawer_drawertrigger",
+      "src_components_ui_drawer_tsx"
+    ],
+    "1": [
+      "checkout_drawer_clearsignature",
+      "checkout_drawer_draw",
+      "checkout_drawer_enddrawing",
+      "checkout_drawer_handleinvest",
+      "checkout_drawer_handleopenchange",
+      "checkout_drawer_handleproceedtosign",
+      "checkout_drawer_startdrawing",
+      "src_components_checkout_drawer_tsx"
+    ],
+    "2": [
+      "agents_api_conventions",
+      "agents_breaking_changes",
+      "agents_docs_reference",
+      "readme_create_next_app",
+      "readme_next_js",
+      "readme_vercel_platform"
+    ],
+    "3": [
+      "src_components_ui_table_tsx",
+      "table_cn",
+      "table_table",
+      "table_tablebody",
+      "table_tableheader"
+    ],
+    "4": [
+      "page_startdigilockerfetch",
+      "page_startfacescan",
+      "page_verifybankpennydrop",
+      "src_app_kyc_page_tsx"
+    ],
+    "5": [
+      "page_handlebiometrics",
+      "page_handlesendotp",
+      "page_handleverifyotp",
+      "src_app_login_page_tsx"
+    ],
+    "6": [
+      "badge_badge",
+      "src_components_ui_badge_tsx",
+      "src_lib_utils_ts",
+      "utils_cn"
+    ],
+    "7": [
+      "public_globe_svg",
+      "public_window_svg",
+      "readme_app_page",
+      "readme_dev_server"
+    ],
+    "8": [
+      "card_cardaction",
+      "card_cn",
+      "src_components_ui_card_tsx"
+    ],
+    "9": [
+      "layout_rootlayout",
+      "src_app_layout_tsx"
+    ],
+    "10": [
+      "page_home",
+      "src_app_page_tsx"
+    ],
+    "11": [
+      "page_propertydetailpage",
+      "src_app_property_id_page_tsx"
+    ],
+    "12": [
+      "page_fetchproperties",
+      "src_app_discovery_page_tsx"
+    ],
+    "13": [
+      "page_adminpage",
+      "src_app_admin_page_tsx"
+    ],
+    "14": [
+      "page_consolepage",
+      "src_app_console_page_tsx"
+    ],
+    "15": [
+      "button_cn",
+      "src_components_ui_button_tsx"
+    ],
+    "16": [
+      "input_input",
+      "src_components_ui_input_tsx"
+    ],
+    "17": [
+      "readme_geist_font",
+      "readme_next_font"
+    ],
+    "18": [
+      "public_next_svg",
+      "public_vercel_svg"
+    ],
+    "19": [
+      "postcss_config_mjs"
+    ],
+    "20": [
+      "next_env_d_ts"
+    ],
+    "21": [
+      "eslint_config_mjs"
+    ],
+    "22": [
+      "next_config_ts"
+    ],
+    "23": [
+      "src_components_roi_calculator_tsx"
+    ],
+    "24": [
+      "src_components_ui_slider_tsx"
+    ],
+    "25": [
+      "public_file_svg"
+    ]
+  },
+  "cohesion": {
+    "0": 0.22,
+    "1": 0.25,
+    "2": 0.33,
+    "3": 0.4,
+    "4": 0.5,
+    "5": 0.5,
+    "6": 0.5,
+    "7": 0.5,
+    "8": 0.67,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0
+  },
+  "gods": [
+    {
+      "id": "readme_next_js",
+      "label": "Next.js Framework",
+      "degree": 3
+    },
+    {
+      "id": "agents_breaking_changes",
+      "label": "Breaking Changes in Next.js Version",
+      "degree": 3
+    },
+    {
+      "id": "badge_badge",
+      "label": "Badge()",
+      "degree": 2
+    },
+    {
+      "id": "utils_cn",
+      "label": "cn()",
+      "degree": 2
+    },
+    {
+      "id": "readme_app_page",
+      "label": "app/page.tsx Entry Point",
+      "degree": 2
+    },
+    {
+      "id": "readme_dev_server",
+      "label": "Development Server",
+      "degree": 2
+    },
+    {
+      "id": "readme_create_next_app",
+      "label": "create-next-app CLI Tool",
+      "degree": 1
+    },
+    {
+      "id": "readme_geist_font",
+      "label": "Geist Font Family",
+      "degree": 1
+    },
+    {
+      "id": "readme_vercel_platform",
+      "label": "Vercel Deployment Platform",
+      "degree": 1
+    },
+    {
+      "id": "readme_next_font",
+      "label": "next/font Optimization Module",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Browser/Window UI Icon",
+      "target": "app/page.tsx Entry Point",
+      "source_files": [
+        "public/window.svg",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 image); connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Globe/Network Icon",
+      "target": "Development Server",
+      "source_files": [
+        "public/globe.svg",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 image); connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Next.js Framework",
+      "target": "Breaking Changes in Next.js Version",
+      "source_files": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Badge()",
+      "target": "cn()",
+      "source_files": [
+        "src/components/ui/badge.tsx",
+        "src/lib/utils.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "Vercel Logo",
+      "target": "Next.js Logo/Wordmark",
+      "source_files": [
+        "public/vercel.svg",
+        "public/next.svg"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source"
+    }
+  ],
+  "questions": [
+    {
+      "type": "verify_inferred",
+      "question": "Are the 3 inferred relationships involving `Breaking Changes in Next.js Version` (e.g. with `Modified APIs and Conventions` and `Documentation in node_modules/next/dist/docs/`) actually correct?",
+      "why": "`Breaking Changes in Next.js Version` has 3 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `app/page.tsx Entry Point` (e.g. with `Development Server` and `Browser/Window UI Icon`) actually correct?",
+      "why": "`app/page.tsx Entry Point` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `create-next-app CLI Tool`, `Geist Font Family`, `Vercel Deployment Platform` to the rest of the system?",
+      "why": "11 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

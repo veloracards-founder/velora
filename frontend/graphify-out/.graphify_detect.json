@@ -1,0 +1,48 @@
+{
+  "files": {
+    "code": [
+      "postcss.config.mjs",
+      "next-env.d.ts",
+      "eslint.config.mjs",
+      "next.config.ts",
+      "src/app/layout.tsx",
+      "src/app/page.tsx",
+      "src/app/kyc/page.tsx",
+      "src/app/property/[id]/page.tsx",
+      "src/app/discovery/page.tsx",
+      "src/app/admin/page.tsx",
+      "src/app/login/page.tsx",
+      "src/app/console/page.tsx",
+      "src/components/checkout-drawer.tsx",
+      "src/components/roi-calculator.tsx",
+      "src/components/ui/card.tsx",
+      "src/components/ui/slider.tsx",
+      "src/components/ui/drawer.tsx",
+      "src/components/ui/badge.tsx",
+      "src/components/ui/table.tsx",
+      "src/components/ui/button.tsx",
+      "src/components/ui/input.tsx",
+      "src/lib/utils.ts"
+    ],
+    "document": [
+      "README.md",
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "paper": [],
+    "image": [
+      "public/file.svg",
+      "public/vercel.svg",
+      "public/next.svg",
+      "public/globe.svg",
+      "public/window.svg"
+    ],
+    "video": []
+  },
+  "total_files": 30,
+  "total_words": 11507,
+  "needs_graph": false,
+  "warning": "Corpus is ~11,507 words - fits in a single context window. You may not need a graph.",
+  "skipped_sensitive": [],
+  "graphifyignore_patterns": 0
+}

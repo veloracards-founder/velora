@@ -1,0 +1,56 @@
+{
+  "files": {
+    "code": [
+      "frontend/postcss.config.mjs",
+      "frontend/next-env.d.ts",
+      "frontend/eslint.config.mjs",
+      "frontend/next.config.ts",
+      "frontend/src/app/layout.tsx",
+      "frontend/src/app/page.tsx",
+      "frontend/src/app/kyc/page.tsx",
+      "frontend/src/app/property/[id]/page.tsx",
+      "frontend/src/app/discovery/page.tsx",
+      "frontend/src/app/admin/page.tsx",
+      "frontend/src/app/login/page.tsx",
+      "frontend/src/app/console/page.tsx",
+      "frontend/src/components/checkout-drawer.tsx",
+      "frontend/src/components/roi-calculator.tsx",
+      "frontend/src/components/ui/card.tsx",
+      "frontend/src/components/ui/slider.tsx",
+      "frontend/src/components/ui/drawer.tsx",
+      "frontend/src/components/ui/badge.tsx",
+      "frontend/src/components/ui/table.tsx",
+      "frontend/src/components/ui/button.tsx",
+      "frontend/src/components/ui/input.tsx",
+      "frontend/src/lib/utils.ts",
+      "contracts/programs/gravity_real/src/rental.rs",
+      "contracts/programs/gravity_real/src/lib.rs",
+      "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "api/src/index.ts",
+      "api/src/services/mca_rera.service.ts",
+      "api/src/services/escrow.service.ts"
+    ],
+    "document": [
+      "frontend/README.md",
+      "frontend/AGENTS.md",
+      "frontend/CLAUDE.md",
+      "frontend/graphify-out/GRAPH_REPORT.md",
+      "security-artifacts/report.md"
+    ],
+    "paper": [],
+    "image": [
+      "frontend/public/file.svg",
+      "frontend/public/vercel.svg",
+      "frontend/public/next.svg",
+      "frontend/public/globe.svg",
+      "frontend/public/window.svg"
+    ],
+    "video": []
+  },
+  "total_files": 38,
+  "total_words": 15367,
+  "needs_graph": false,
+  "warning": "Corpus is ~15,367 words - fits in a single context window. You may not need a graph.",
+  "skipped_sensitive": [],
+  "graphifyignore_patterns": 0
+}

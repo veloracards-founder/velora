@@ -1,0 +1,352 @@
+{
+  "communities": {
+    "0": [
+      "contracts_programs_gravity_real_src_lib_rs",
+      "contracts_programs_gravity_real_src_rental_rs",
+      "lib_claim_rental_yield",
+      "lib_deposit_rental_yield",
+      "lib_initialize_property",
+      "lib_initializeproperty",
+      "lib_kycstate",
+      "lib_log_kyc_hash",
+      "lib_logkychash",
+      "lib_propertyrecord",
+      "rental_claim_yield",
+      "rental_claimrecord",
+      "rental_claimyield",
+      "rental_deposit_yield",
+      "rental_deposityield",
+      "rental_errorcode"
+    ],
+    "1": [
+      "agents_docs_in_node_modules",
+      "agents_modified_apis_conventions",
+      "agents_nextjs_breaking_changes",
+      "graph_report_deployment",
+      "public_globe_icon",
+      "public_window_icon",
+      "readme_app_page_entry",
+      "readme_create_next_app_cli",
+      "readme_dev_server",
+      "readme_nextjs_framework",
+      "readme_vercel_deployment"
+    ],
+    "2": [
+      "drawer_cn",
+      "drawer_drawer",
+      "drawer_drawerclose",
+      "drawer_drawerdescription",
+      "drawer_draweroverlay",
+      "drawer_drawerportal",
+      "drawer_drawertitle",
+      "drawer_drawertrigger",
+      "frontend_src_components_ui_drawer_tsx"
+    ],
+    "3": [
+      "checkout_drawer_clearsignature",
+      "checkout_drawer_draw",
+      "checkout_drawer_enddrawing",
+      "checkout_drawer_handleinvest",
+      "checkout_drawer_handleopenchange",
+      "checkout_drawer_handleproceedtosign",
+      "checkout_drawer_startdrawing",
+      "frontend_src_components_checkout_drawer_tsx"
+    ],
+    "4": [
+      "contracts_programs_gravity_real_src_transfer_hook_rs",
+      "lib_execute_transfer",
+      "transfer_hook_antigravityerror",
+      "transfer_hook_execute_hook",
+      "transfer_hook_executetransferhook",
+      "transfer_hook_usertransfertracker"
+    ],
+    "5": [
+      "frontend_src_components_ui_table_tsx",
+      "table_cn",
+      "table_table",
+      "table_tablebody",
+      "table_tableheader"
+    ],
+    "6": [
+      "security_console_log_issue",
+      "security_infrastructure_audit",
+      "security_secrets_detection",
+      "security_static_analysis",
+      "security_unchecked_account_issue"
+    ],
+    "7": [
+      "frontend_src_app_kyc_page_tsx",
+      "page_startdigilockerfetch",
+      "page_startfacescan",
+      "page_verifybankpennydrop"
+    ],
+    "8": [
+      "frontend_src_app_login_page_tsx",
+      "page_handlebiometrics",
+      "page_handlesendotp",
+      "page_handleverifyotp"
+    ],
+    "9": [
+      "badge_badge",
+      "frontend_src_components_ui_badge_tsx",
+      "frontend_src_lib_utils_ts",
+      "utils_cn"
+    ],
+    "10": [
+      "card_cardaction",
+      "card_cn",
+      "frontend_src_components_ui_card_tsx"
+    ],
+    "11": [
+      "api_src_index_ts",
+      "index_readdb",
+      "index_writedb"
+    ],
+    "12": [
+      "api_src_services_mca_rera_service_ts",
+      "mca_rera_service_verifyreraproject",
+      "mca_rera_service_verifyspv"
+    ],
+    "13": [
+      "frontend_src_app_layout_tsx",
+      "layout_rootlayout"
+    ],
+    "14": [
+      "frontend_src_app_page_tsx",
+      "page_home"
+    ],
+    "15": [
+      "frontend_src_app_property_id_page_tsx",
+      "page_propertydetailpage"
+    ],
+    "16": [
+      "frontend_src_app_discovery_page_tsx",
+      "page_fetchproperties"
+    ],
+    "17": [
+      "frontend_src_app_admin_page_tsx",
+      "page_adminpage"
+    ],
+    "18": [
+      "frontend_src_app_console_page_tsx",
+      "page_consolepage"
+    ],
+    "19": [
+      "button_cn",
+      "frontend_src_components_ui_button_tsx"
+    ],
+    "20": [
+      "frontend_src_components_ui_input_tsx",
+      "input_input"
+    ],
+    "21": [
+      "api_src_services_escrow_service_ts",
+      "escrow_service_initiateescrow"
+    ],
+    "22": [
+      "readme_geist_font",
+      "readme_nextfont_optimization"
+    ],
+    "23": [
+      "public_nextjs_logo",
+      "public_vercel_logo"
+    ],
+    "24": [
+      "frontend_postcss_config_mjs"
+    ],
+    "25": [
+      "frontend_next_env_d_ts"
+    ],
+    "26": [
+      "frontend_eslint_config_mjs"
+    ],
+    "27": [
+      "frontend_next_config_ts"
+    ],
+    "28": [
+      "frontend_src_components_roi_calculator_tsx"
+    ],
+    "29": [
+      "frontend_src_components_ui_slider_tsx"
+    ],
+    "30": [
+      "public_file_icon"
+    ],
+    "31": [
+      "graph_report_nextjs_core"
+    ],
+    "32": [
+      "graph_report_ui_components"
+    ],
+    "33": [
+      "graph_report_layout_system"
+    ]
+  },
+  "cohesion": {
+    "0": 0.13,
+    "1": 0.22,
+    "2": 0.22,
+    "3": 0.25,
+    "4": 0.33,
+    "5": 0.4,
+    "6": 0.4,
+    "7": 0.5,
+    "8": 0.5,
+    "9": 0.5,
+    "10": 0.67,
+    "11": 0.67,
+    "12": 0.67,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0
+  },
+  "gods": [
+    {
+      "id": "security_static_analysis",
+      "label": "Static Analysis & Bad Patterns (Semgrep)",
+      "degree": 4
+    },
+    {
+      "id": "graph_report_deployment",
+      "label": "Next.js Frontend Project Setup and Deployment",
+      "degree": 4
+    },
+    {
+      "id": "readme_nextjs_framework",
+      "label": "Next.js Framework",
+      "degree": 3
+    },
+    {
+      "id": "readme_dev_server",
+      "label": "Development Server",
+      "degree": 3
+    },
+    {
+      "id": "readme_app_page_entry",
+      "label": "app/page.tsx Entry Point",
+      "degree": 3
+    },
+    {
+      "id": "agents_nextjs_breaking_changes",
+      "label": "Breaking Changes in Next.js Version",
+      "degree": 3
+    },
+    {
+      "id": "badge_badge",
+      "label": "Badge()",
+      "degree": 2
+    },
+    {
+      "id": "utils_cn",
+      "label": "cn()",
+      "degree": 2
+    },
+    {
+      "id": "rental_deposit_yield",
+      "label": "deposit_yield()",
+      "degree": 2
+    },
+    {
+      "id": "rental_claim_yield",
+      "label": "claim_yield()",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Globe/Network Icon",
+      "target": "Development Server",
+      "source_files": [
+        "frontend/public/globe.svg",
+        "frontend/README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 image); semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Browser/Window UI Icon",
+      "target": "app/page.tsx Entry Point",
+      "source_files": [
+        "frontend/public/window.svg",
+        "frontend/README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 image); semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Vercel Logo",
+      "target": "Next.js Logo/Wordmark",
+      "source_files": [
+        "frontend/public/vercel.svg",
+        "frontend/public/next.svg"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Badge()",
+      "target": "cn()",
+      "source_files": [
+        "frontend/src/components/ui/badge.tsx",
+        "frontend/src/lib/utils.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "deposit_rental_yield()",
+      "target": "deposit_yield()",
+      "source_files": [
+        "contracts/programs/gravity_real/src/lib.rs",
+        "contracts/programs/gravity_real/src/rental.rs"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `execute_transfer()` connect `Community 4` to `Community 0`?",
+      "why": "High betweenness centrality (0.013) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `Static Analysis & Bad Patterns (Semgrep)` (e.g. with `Secrets Detection (Gitleaks)` and `Infrastructure as Code Audit (Checkov)`) actually correct?",
+      "why": "`Static Analysis & Bad Patterns (Semgrep)` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `DepositYield`, `ClaimYield`, `ClaimRecord` to the rest of the system?",
+      "why": "27 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

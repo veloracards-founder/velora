@@ -1,0 +1,459 @@
+{
+  "users": {
+    "user123": {
+      "id": "user123",
+      "name": "Arpit Gupta",
+      "phone": "9999988888",
+      "email": "arpit@antigravity.io",
+      "profileType": "NRI",
+      "kyc": {
+        "status": "APPROVED",
+        "digilockerHash": "0x5794f1d9kycd2d8",
+        "pan": "ABCDE1234F",
+        "aadhaar": "123456789012",
+        "faceMatchScore": 0.98
+      },
+      "bankDetails": {
+        "accountNumber": "999912345678",
+        "ifsc": "ICIC0000001",
+        "status": "VERIFIED"
+      },
+      "walletPublicKey": "AG4vY7GzK2xP9aTjQ8mN5vL3kS1wR4eE",
+      "investmentManagerId": "MGR-007",
+      "walletBalance": 10045000,
+      "sips": [
+        {
+          "basketId": "b1",
+          "name": "Luxury Residential Baskets",
+          "amount": 15000,
+          "frequency": "Monthly",
+          "status": "ACTIVE",
+          "nextDate": 1783414227088
+        }
+      ]
+    }
+  },
+  "properties": {
+    "dlf-camellias": {
+      "id": "dlf-camellias",
+      "name": "DLF The Camellias",
+      "reraNumber": "HARERA/GGM/2018/14",
+      "spvName": "Camellias Trust SPV Pvt Ltd",
+      "spvMcaHash": "0x3a9b1c7f...e2a9",
+      "location": "Sector 42, Gurugram, Haryana",
+      "dev": "DLF Limited",
+      "valuation": 1200000000,
+      "minInvestment": 50000,
+      "yield": "7.5%",
+      "appreciation": "13.0%",
+      "totalFractionsMinted": 120000,
+      "availableFractions": 85000,
+      "about": "The Camellias is DLF's latest ultra-luxury residential offering in DLF 5, Gurugram. It offers unparalleled views, expansive living spaces, and a world-class clubhouse. It is designed to be India's finest address, setting new benchmarks in luxury living.",
+      "builder": "DLF is India's largest publicly listed real estate company, with residential, commercial, and retail properties in 15 states and 24 cities. Known for defining the skyline of Gurugram.",
+      "history": [
+        {
+          "month": "Jan",
+          "price": 10000
+        },
+        {
+          "month": "Feb",
+          "price": 10200
+        },
+        {
+          "month": "Mar",
+          "price": 10500
+        },
+        {
+          "month": "Apr",
+          "price": 10400
+        },
+        {
+          "month": "May",
+          "price": 10800
+        },
+        {
+          "month": "Jun",
+          "price": 11200
+        },
+        {
+          "month": "Jul",
+          "price": 10000
+        }
+      ],
+      "occupancy": "100% Occupied"
+    },
+    "lodha-park": {
+      "id": "lodha-park",
+      "name": "Lodha The Park",
+      "reraNumber": "MHRERA/P51900001339",
+      "spvName": "Lodha Park Development SPV",
+      "spvMcaHash": "0x7e8d...b8c3",
+      "location": "Worli, Mumbai, Maharashtra",
+      "dev": "Lodha Group",
+      "valuation": 850000002,
+      "minInvestment": 25000,
+      "yield": "7.8%",
+      "appreciation": "10.2%",
+      "totalFractionsMinted": 85000,
+      "availableFractions": 62000,
+      "about": "Located in the heart of South Mumbai, Lodha The Park is a 17-acre development set around a 7-acre private park. It features premium residences, a clubhouse, and views of the Arabian Sea and the Bandra-Worli Sea Link.",
+      "builder": "Lodha Group (Macrotech Developers) is one of India's top real estate developers, famous for delivering premium residential and commercial spaces globally, including Trump Tower Mumbai.",
+      "history": [
+        {
+          "month": "Jan",
+          "price": 8000
+        },
+        {
+          "month": "Feb",
+          "price": 8100
+        },
+        {
+          "month": "Mar",
+          "price": 8300
+        },
+        {
+          "month": "Apr",
+          "price": 8250
+        },
+        {
+          "month": "May",
+          "price": 8400
+        },
+        {
+          "month": "Jun",
+          "price": 8600
+        },
+        {
+          "month": "Jul",
+          "price": 10000
+        }
+      ],
+      "occupancy": "100% Occupied"
+    },
+    "godrej-woods": {
+      "id": "godrej-woods",
+      "name": "Godrej Woods",
+      "reraNumber": "UPRERAPRJ704739",
+      "spvName": "Godrej Woods Residency SPV",
+      "spvMcaHash": "0x2c4e...d9f1",
+      "location": "Sector 43, Noida, Uttar Pradesh",
+      "dev": "Godrej Properties",
+      "valuation": 500000000,
+      "minInvestment": 10000,
+      "yield": "9.5%",
+      "appreciation": "15.0%",
+      "totalFractionsMinted": 50000,
+      "availableFractions": 43000,
+      "about": "Godrej Woods in Sector 43, Noida, brings the lush green environment into luxury living. It features dense urban forestry, a cascading waterway, and elevated walkways, offering a unique living experience.",
+      "builder": "Godrej Properties brings the Godrej Group philosophy of innovation, sustainability, and excellence to the real estate industry. Each development combines a 125-year legacy with cutting-edge design.",
+      "history": [
+        {
+          "month": "Jan",
+          "price": 5000
+        },
+        {
+          "month": "Feb",
+          "price": 5150
+        },
+        {
+          "month": "Mar",
+          "price": 5400
+        },
+        {
+          "month": "Apr",
+          "price": 5600
+        },
+        {
+          "month": "May",
+          "price": 5900
+        },
+        {
+          "month": "Jun",
+          "price": 6200
+        }
+      ]
+    },
+    "prestige-golfshire": {
+      "id": "prestige-golfshire",
+      "name": "Prestige Golfshire",
+      "reraNumber": "K RERA/1251/309/PR/170916/000109",
+      "spvName": "Prestige Golfshire Estate SPV",
+      "spvMcaHash": "0x5a1d...c9b2",
+      "location": "Nandi Hills, Bengaluru, Karnataka",
+      "dev": "Prestige Group",
+      "valuation": 950000000,
+      "minInvestment": 15000,
+      "yield": "8.9%",
+      "appreciation": "11.8%",
+      "totalFractionsMinted": 95000,
+      "availableFractions": 72000,
+      "about": "Set to the backdrop of the picturesque Nandi Hills, Prestige Golfshire is a premium golf-themed residential development. It spans 275 acres and includes ultra-luxury mansions, a luxury hotel, and an 18-hole championship golf course.",
+      "builder": "The Prestige Group is one of South India's leading property developers. With over 250 completed projects, they are known for their signature developments in residential, commercial, retail, and hospitality.",
+      "history": [
+        {
+          "month": "Jan",
+          "price": 7000
+        },
+        {
+          "month": "Feb",
+          "price": 7050
+        },
+        {
+          "month": "Mar",
+          "price": 7200
+        },
+        {
+          "month": "Apr",
+          "price": 7400
+        },
+        {
+          "month": "May",
+          "price": 7350
+        },
+        {
+          "month": "Jun",
+          "price": 7600
+        }
+      ]
+    }
+  },
+  "transactionLedger": [
+    {
+      "txnId": "TXN99881122",
+      "userId": "user123",
+      "propertyId": "dlf-camellias",
+      "fractionCount": 14500,
+      "amount": 145000,
+      "escrowStatus": "COMPLETED",
+      "esignHash": "0x4e8a5b2c7f1a3e9d8c0b",
+      "timestamp": 1782200000000
+    },
+    {
+      "txnId": "TXN99881123",
+      "userId": "user123",
+      "propertyId": "lodha-park",
+      "fractionCount": 8500,
+      "amount": 85000,
+      "escrowStatus": "COMPLETED",
+      "esignHash": "0x1d2c3e4f5a6b7c8d9e0f",
+      "timestamp": 1782210000000
+    },
+    {
+      "txnId": "TXN_XFER_52599434",
+      "userId": "user123",
+      "propertyId": "dlf-camellias",
+      "fractionCount": -1000,
+      "amount": -10000000,
+      "escrowStatus": "COMPLETED",
+      "esignHash": "TRADEX_RESALE_DEBIT",
+      "timestamp": 1780174822691
+    },
+    {
+      "txnId": "TXN_BUY_27041058",
+      "userId": "user_market_maker",
+      "propertyId": "dlf-camellias",
+      "fractionCount": 1000,
+      "amount": 10000000,
+      "escrowStatus": "COMPLETED",
+      "esignHash": "TRADEX_RESALE_CREDIT",
+      "timestamp": 1780174822692
+    }
+  ],
+  "sellOffers": [
+    {
+      "offerId": "OFFER563031",
+      "userId": "user123",
+      "propertyId": "dlf-camellias",
+      "fractions": 1000,
+      "pricePerFraction": 10000,
+      "totalValue": 10000000,
+      "status": "SETTLED",
+      "timestamp": 1780174820644
+    }
+  ],
+  "auditLogs": [
+    {
+      "timestamp": 1780822227277,
+      "userId": "user123",
+      "event": "Systematic Investment Plan Setup",
+      "details": "Configured Monthly SIP of ₹15,000 in Luxury Residential Baskets",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780203829420,
+      "userId": "admin",
+      "event": "Admin Operator Authenticated",
+      "details": "Secure administrative session initiated successfully",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780203705379,
+      "userId": "user123",
+      "event": "Penny-Drop Bank Verification Completed",
+      "details": "Bank Acc: 999912345678 | IFSC: ICIC0000001",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780203705374,
+      "userId": "user123",
+      "event": "DigiLocker KYC Approved",
+      "details": "PAN: ABCDE1234F | ZK-Identity: Whitelisted",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780175494736,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: NRI",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780175493916,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: RESIDENT",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780175467056,
+      "userId": "admin",
+      "event": "Admin Operator Authenticated",
+      "details": "Secure administrative session initiated successfully",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780175458458,
+      "userId": "admin",
+      "event": "Admin Login Failed",
+      "details": "Failed attempt with Employee ID: ARP-3288",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780175444410,
+      "userId": "admin",
+      "event": "Admin Login Failed",
+      "details": "Failed attempt with Employee ID: ARP-3288",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174872262,
+      "userId": "admin",
+      "event": "On-the-Fly RWA Index Revaluation",
+      "details": "Property ID: lodha-park | Prev: ₹850,000,000 | New: ₹850,000,002",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174829267,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: NRI",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174822692,
+      "userId": "user123",
+      "event": "TradeX Exit Settled (T+2)",
+      "details": "Sold 1,000 shares. Settled ₹10,000,000 to wallet.",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174820665,
+      "userId": "user123",
+      "event": "Secondary Resale Offer Posted",
+      "details": "Listed 1,000 fractions of dlf-camellias on TradeX at ₹10000/frac",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174794231,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: RESIDENT",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174793570,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: NRI",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174792701,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: RESIDENT",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174792017,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: NRI",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174791856,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: RESIDENT",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174790720,
+      "userId": "user123",
+      "event": "TDS Profile Type Switched",
+      "details": "Tax bracket modified to: NRI",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174749199,
+      "userId": "admin",
+      "event": "On-the-Fly RWA Index Revaluation",
+      "details": "Property ID: dlf-camellias | Prev: ₹1,200,000,000 | New: ₹1,200,000,000",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174674372,
+      "userId": "user123",
+      "event": "Penny-Drop Bank Verification Completed",
+      "details": "Bank Acc: 999912345678 | IFSC: ICIC0000001",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1780174674372,
+      "userId": "user123",
+      "event": "DigiLocker KYC Approved",
+      "details": "PAN: ABCDE1234F | ZK-Identity: Whitelisted",
+      "device": "Brave macOS"
+    },
+    {
+      "timestamp": 1782200000000,
+      "userId": "user123",
+      "event": "OTP Login Initiated",
+      "details": "IP: 192.168.1.102 | Device: Brave macOS",
+      "device": "Brave OS"
+    },
+    {
+      "timestamp": 1782200040000,
+      "userId": "user123",
+      "event": "DigiLocker KYC Verification Initiated",
+      "details": "PAN: ABCDE1234F | Aadhaar: 123456789012",
+      "device": "Brave OS"
+    },
+    {
+      "timestamp": 1782200100000,
+      "userId": "user123",
+      "event": "DigiLocker KYC Approved",
+      "details": "Face Match score: 98% | ZK-Identity: Whitelisted",
+      "device": "Brave OS"
+    },
+    {
+      "timestamp": 1782200120000,
+      "userId": "user123",
+      "event": "Penny-Drop Bank Verification Completed",
+      "details": "Bank Acc: 999912345678 | IFSC: ICIC0000001",
+      "device": "Brave OS"
+    }
+  ],
+  "escrowQueue": []
+}

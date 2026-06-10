@@ -1,0 +1,10 @@
+frontend/README.md
+frontend/AGENTS.md
+frontend/CLAUDE.md
+frontend/graphify-out/GRAPH_REPORT.md
+security-artifacts/report.md
+frontend/public/file.svg
+frontend/public/vercel.svg
+frontend/public/next.svg
+frontend/public/globe.svg
+frontend/public/window.svg

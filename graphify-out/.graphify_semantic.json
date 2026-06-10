@@ -1,0 +1,2550 @@
+{
+  "nodes": [
+    {
+      "id": "frontend_postcss_config_mjs",
+      "label": "postcss.config.mjs",
+      "file_type": "code",
+      "source_file": "frontend/postcss.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_next_env_d_ts",
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "frontend/next-env.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_eslint_config_mjs",
+      "label": "eslint.config.mjs",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_next_config_ts",
+      "label": "next.config.ts",
+      "file_type": "code",
+      "source_file": "frontend/next.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_src_app_layout_tsx",
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/app/layout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "layout_rootlayout",
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/layout.tsx",
+      "source_location": "L20"
+    },
+    {
+      "id": "frontend_src_app_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/app/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_home",
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/page.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "frontend_src_app_kyc_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_startdigilockerfetch",
+      "label": "startDigiLockerFetch()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L25"
+    },
+    {
+      "id": "page_startfacescan",
+      "label": "startFaceScan()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L35"
+    },
+    {
+      "id": "page_verifybankpennydrop",
+      "label": "verifyBankPennyDrop()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L46"
+    },
+    {
+      "id": "frontend_src_app_property_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/app/property/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_propertydetailpage",
+      "label": "PropertyDetailPage()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/property/[id]/page.tsx",
+      "source_location": "L105"
+    },
+    {
+      "id": "frontend_src_app_discovery_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_fetchproperties",
+      "label": "fetchProperties()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L34"
+    },
+    {
+      "id": "frontend_src_app_admin_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminpage",
+      "label": "AdminPage()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L24"
+    },
+    {
+      "id": "frontend_src_app_login_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_handlesendotp",
+      "label": "handleSendOtp()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "page_handleverifyotp",
+      "label": "handleVerifyOtp()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L21"
+    },
+    {
+      "id": "page_handlebiometrics",
+      "label": "handleBiometrics()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L27"
+    },
+    {
+      "id": "frontend_src_app_console_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_consolepage",
+      "label": "ConsolePage()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L33"
+    },
+    {
+      "id": "frontend_src_components_checkout_drawer_tsx",
+      "label": "checkout-drawer.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "checkout_drawer_startdrawing",
+      "label": "startDrawing()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L44"
+    },
+    {
+      "id": "checkout_drawer_draw",
+      "label": "draw()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L63"
+    },
+    {
+      "id": "checkout_drawer_enddrawing",
+      "label": "endDrawing()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L79"
+    },
+    {
+      "id": "checkout_drawer_clearsignature",
+      "label": "clearSignature()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L83"
+    },
+    {
+      "id": "checkout_drawer_handleproceedtosign",
+      "label": "handleProceedToSign()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L92"
+    },
+    {
+      "id": "checkout_drawer_handleinvest",
+      "label": "handleInvest()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L96"
+    },
+    {
+      "id": "checkout_drawer_handleopenchange",
+      "label": "handleOpenChange()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L128"
+    },
+    {
+      "id": "frontend_src_components_roi_calculator_tsx",
+      "label": "roi-calculator.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/roi-calculator.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_src_components_ui_card_tsx",
+      "label": "card.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "card_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "card_cardaction",
+      "label": "CardAction()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L59"
+    },
+    {
+      "id": "frontend_src_components_ui_slider_tsx",
+      "label": "slider.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/slider.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_src_components_ui_drawer_tsx",
+      "label": "drawer.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "drawer_drawer",
+      "label": "Drawer()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "drawer_drawertrigger",
+      "label": "DrawerTrigger()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "drawer_drawerportal",
+      "label": "DrawerPortal()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L20"
+    },
+    {
+      "id": "drawer_drawerclose",
+      "label": "DrawerClose()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "drawer_draweroverlay",
+      "label": "DrawerOverlay()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "drawer_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L75"
+    },
+    {
+      "id": "drawer_drawertitle",
+      "label": "DrawerTitle()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L94"
+    },
+    {
+      "id": "drawer_drawerdescription",
+      "label": "DrawerDescription()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L110"
+    },
+    {
+      "id": "frontend_src_components_ui_badge_tsx",
+      "label": "badge.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "badge_badge",
+      "label": "Badge()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L30"
+    },
+    {
+      "id": "frontend_src_components_ui_table_tsx",
+      "label": "table.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "table_table",
+      "label": "Table()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "table_tableheader",
+      "label": "TableHeader()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "table_tablebody",
+      "label": "TableBody()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "table_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L46"
+    },
+    {
+      "id": "frontend_src_components_ui_button_tsx",
+      "label": "button.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/button.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "button_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/button.tsx",
+      "source_location": "L52"
+    },
+    {
+      "id": "frontend_src_components_ui_input_tsx",
+      "label": "input.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/input.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "input_input",
+      "label": "Input()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ui/input.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "frontend_src_lib_utils_ts",
+      "label": "utils.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/utils.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "frontend/src/lib/utils.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "contracts_programs_gravity_real_src_rental_rs",
+      "label": "rental.rs",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L1"
+    },
+    {
+      "id": "rental_deposityield",
+      "label": "DepositYield",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L6"
+    },
+    {
+      "id": "rental_claimyield",
+      "label": "ClaimYield",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L19"
+    },
+    {
+      "id": "rental_claimrecord",
+      "label": "ClaimRecord",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L44"
+    },
+    {
+      "id": "rental_deposit_yield",
+      "label": "deposit_yield()",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L49"
+    },
+    {
+      "id": "rental_claim_yield",
+      "label": "claim_yield()",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L64"
+    },
+    {
+      "id": "rental_errorcode",
+      "label": "ErrorCode",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L109"
+    },
+    {
+      "id": "contracts_programs_gravity_real_src_lib_rs",
+      "label": "lib.rs",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_initialize_property",
+      "label": "initialize_property()",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L17"
+    },
+    {
+      "id": "lib_log_kyc_hash",
+      "label": "log_kyc_hash()",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L40"
+    },
+    {
+      "id": "lib_deposit_rental_yield",
+      "label": "deposit_rental_yield()",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L48"
+    },
+    {
+      "id": "lib_claim_rental_yield",
+      "label": "claim_rental_yield()",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L53"
+    },
+    {
+      "id": "lib_execute_transfer",
+      "label": "execute_transfer()",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L59"
+    },
+    {
+      "id": "lib_initializeproperty",
+      "label": "InitializeProperty",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L65"
+    },
+    {
+      "id": "lib_propertyrecord",
+      "label": "PropertyRecord",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L74"
+    },
+    {
+      "id": "lib_logkychash",
+      "label": "LogKycHash",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L82"
+    },
+    {
+      "id": "lib_kycstate",
+      "label": "KycState",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L97"
+    },
+    {
+      "id": "contracts_programs_gravity_real_src_transfer_hook_rs",
+      "label": "transfer_hook.rs",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L1"
+    },
+    {
+      "id": "transfer_hook_antigravityerror",
+      "label": "AntigravityError",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L6"
+    },
+    {
+      "id": "transfer_hook_executetransferhook",
+      "label": "ExecuteTransferHook",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L14"
+    },
+    {
+      "id": "transfer_hook_usertransfertracker",
+      "label": "UserTransferTracker",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L32"
+    },
+    {
+      "id": "transfer_hook_execute_hook",
+      "label": "execute_hook()",
+      "file_type": "code",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L37"
+    },
+    {
+      "id": "api_src_index_ts",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "api/src/index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "index_readdb",
+      "label": "readDB()",
+      "file_type": "code",
+      "source_file": "api/src/index.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "index_writedb",
+      "label": "writeDB()",
+      "file_type": "code",
+      "source_file": "api/src/index.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "api_src_services_mca_rera_service_ts",
+      "label": "mca_rera.service.ts",
+      "file_type": "code",
+      "source_file": "api/src/services/mca_rera.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "mca_rera_service_verifyspv",
+      "label": "verifySPV()",
+      "file_type": "code",
+      "source_file": "api/src/services/mca_rera.service.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "mca_rera_service_verifyreraproject",
+      "label": "verifyRERAProject()",
+      "file_type": "code",
+      "source_file": "api/src/services/mca_rera.service.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "api_src_services_escrow_service_ts",
+      "label": "escrow.service.ts",
+      "file_type": "code",
+      "source_file": "api/src/services/escrow.service.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "escrow_service_initiateescrow",
+      "label": "initiateEscrow()",
+      "file_type": "code",
+      "source_file": "api/src/services/escrow.service.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "readme_nextjs_framework",
+      "label": "Next.js Framework",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_create_next_app_cli",
+      "label": "create-next-app CLI Tool",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_dev_server",
+      "label": "Development Server",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 5-14",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_app_page_entry",
+      "label": "app/page.tsx Entry Point",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 19",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_geist_font",
+      "label": "Geist Font Family",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 21",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_nextfont_optimization",
+      "label": "next/font Optimization Module",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 21",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_vercel_deployment",
+      "label": "Vercel Deployment Platform",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 32-36",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agents_nextjs_breaking_changes",
+      "label": "Breaking Changes in Next.js Version",
+      "file_type": "document",
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 2-4",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agents_modified_apis_conventions",
+      "label": "Modified APIs and Conventions",
+      "file_type": "document",
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agents_docs_in_node_modules",
+      "label": "Documentation in node_modules/next/dist/docs/",
+      "file_type": "document",
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 4",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_secrets_detection",
+      "label": "Secrets Detection (Gitleaks)",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 8-12",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_static_analysis",
+      "label": "Static Analysis & Bad Patterns (Semgrep)",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 15-24",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_infrastructure_audit",
+      "label": "Infrastructure as Code Audit (Checkov)",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 28-31",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_console_log_issue",
+      "label": "Console.log in Production Code Issue",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 19-21",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_unchecked_account_issue",
+      "label": "UncheckedAccount in Anchor Issue",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 22-24",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_file_icon",
+      "label": "Document File Icon",
+      "file_type": "image",
+      "source_file": "frontend/public/file.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_vercel_logo",
+      "label": "Vercel Logo",
+      "file_type": "image",
+      "source_file": "frontend/public/vercel.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_nextjs_logo",
+      "label": "Next.js Logo/Wordmark",
+      "file_type": "image",
+      "source_file": "frontend/public/next.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_globe_icon",
+      "label": "Globe/Network Icon",
+      "file_type": "image",
+      "source_file": "frontend/public/globe.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_window_icon",
+      "label": "Browser/Window UI Icon",
+      "file_type": "image",
+      "source_file": "frontend/public/window.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_report_nextjs_core",
+      "label": "Next.js Core Architecture",
+      "file_type": "document",
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 12",
+      "source_url": null,
+      "captured_at": "2026-05-23",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_report_ui_components",
+      "label": "UI Components Community",
+      "file_type": "document",
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 13",
+      "source_url": null,
+      "captured_at": "2026-05-23",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_report_layout_system",
+      "label": "Layout System",
+      "file_type": "document",
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 14",
+      "source_url": null,
+      "captured_at": "2026-05-23",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_report_deployment",
+      "label": "Next.js Frontend Project Setup and Deployment",
+      "file_type": "document",
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "source_url": null,
+      "captured_at": "2026-05-23",
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "frontend_next_env_d_ts",
+      "target": "frontend_next_types_routes_d_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/next-env.d.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_eslint_config_mjs",
+      "target": "config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/eslint.config.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_eslint_config_mjs",
+      "target": "core_web_vitals",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/eslint.config.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_eslint_config_mjs",
+      "target": "typescript",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/eslint.config.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_next_config_ts",
+      "target": "next",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/next.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "next",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/layout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "google",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "frontend_src_app_globals_css",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "layout_rootlayout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/layout.tsx",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "page_home",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "navigation",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "page_startdigilockerfetch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "page_startfacescan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_kyc_page_tsx",
+      "target": "page_verifybankpennydrop",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/kyc/page.tsx",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_property_id_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/property/[id]/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_property_id_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/property/[id]/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_property_id_page_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/property/[id]/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_property_id_page_tsx",
+      "target": "recharts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/property/[id]/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_property_id_page_tsx",
+      "target": "checkout_drawer",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/property/[id]/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_property_id_page_tsx",
+      "target": "page_propertydetailpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/property/[id]/page.tsx",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "badge",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "roi_calculator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_discovery_page_tsx",
+      "target": "page_fetchproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/discovery/page.tsx",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "badge",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "table",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_admin_page_tsx",
+      "target": "page_adminpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/admin/page.tsx",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_login_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_login_page_tsx",
+      "target": "navigation",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_login_page_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_login_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_login_page_tsx",
+      "target": "page_handlesendotp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_login_page_tsx",
+      "target": "page_handleverifyotp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_login_page_tsx",
+      "target": "page_handlebiometrics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/login/page.tsx",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "framer_motion",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "table",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "badge",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_console_page_tsx",
+      "target": "page_consolepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/console/page.tsx",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "drawer",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "checkout_drawer_startdrawing",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "checkout_drawer_draw",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "checkout_drawer_enddrawing",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "checkout_drawer_clearsignature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "checkout_drawer_handleproceedtosign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "checkout_drawer_handleinvest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_checkout_drawer_tsx",
+      "target": "checkout_drawer_handleopenchange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/checkout-drawer.tsx",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_roi_calculator_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/roi-calculator.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_roi_calculator_tsx",
+      "target": "slider",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/roi-calculator.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_roi_calculator_tsx",
+      "target": "card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/roi-calculator.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_roi_calculator_tsx",
+      "target": "badge",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/roi-calculator.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "card_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "card_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "card_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_card_tsx",
+      "target": "card_cardaction",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/card.tsx",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_slider_tsx",
+      "target": "slider",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/slider.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_slider_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/slider.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "vaul",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "drawer_drawer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "drawer_drawertrigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "drawer_drawerportal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "drawer_drawerclose",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "drawer_draweroverlay",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "drawer_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "drawer_drawertitle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_drawer_tsx",
+      "target": "drawer_drawerdescription",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/drawer.tsx",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "merge_props",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "use_render",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "class_variance_authority",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_badge_tsx",
+      "target": "badge_badge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/badge.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "table_table",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "table_tableheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "table_tablebody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "table_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "table_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "table_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_table_tsx",
+      "target": "table_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/table.tsx",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/button.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "class_variance_authority",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/button.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/button.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_button_tsx",
+      "target": "button_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/button.tsx",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_input_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/input.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_input_tsx",
+      "target": "input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/input.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_input_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/input.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_components_ui_input_tsx",
+      "target": "input_input",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui/input.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "clsx",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/utils.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "tailwind_merge",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/utils.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "utils_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/lib/utils.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "prelude",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "token",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "propertyrecord",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "rental_deposityield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "rental_claimyield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "rental_claimrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "rental_deposit_yield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "rental_claim_yield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_rental_rs",
+      "target": "rental_errorcode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/rental.rs",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "prelude",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "rental",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "transfer_hook",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "super",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_initialize_property",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_log_kyc_hash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_deposit_rental_yield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_claim_rental_yield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_execute_transfer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_initializeproperty",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_propertyrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_logkychash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_lib_rs",
+      "target": "lib_kycstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/lib.rs",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_transfer_hook_rs",
+      "target": "prelude",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_transfer_hook_rs",
+      "target": "kycstate",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_transfer_hook_rs",
+      "target": "transfer_hook_antigravityerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_transfer_hook_rs",
+      "target": "transfer_hook_executetransferhook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_transfer_hook_rs",
+      "target": "transfer_hook_usertransfertracker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_programs_gravity_real_src_transfer_hook_rs",
+      "target": "transfer_hook_execute_hook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/programs/gravity_real/src/transfer_hook.rs",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_index_ts",
+      "target": "express",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/index.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_index_ts",
+      "target": "cors",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/index.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_index_ts",
+      "target": "fs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/index.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_index_ts",
+      "target": "path",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/index.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_index_ts",
+      "target": "index_readdb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/index.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_index_ts",
+      "target": "index_writedb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/index.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_services_mca_rera_service_ts",
+      "target": "mca_rera_service_verifyspv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/services/mca_rera.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_services_mca_rera_service_ts",
+      "target": "mca_rera_service_verifyreraproject",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/services/mca_rera.service.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "api_src_services_escrow_service_ts",
+      "target": "escrow_service_initiateescrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "api/src/services/escrow.service.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_create_next_app_cli",
+      "target": "readme_nextjs_framework",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/README.md",
+      "source_location": "line 1",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_dev_server",
+      "target": "readme_app_page_entry",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/README.md",
+      "source_location": "line 5-19",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_nextfont_optimization",
+      "target": "readme_geist_font",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/README.md",
+      "source_location": "line 21",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_nextjs_framework",
+      "target": "readme_vercel_deployment",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/README.md",
+      "source_location": "line 32",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_modified_apis_conventions",
+      "target": "agents_nextjs_breaking_changes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 3-4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_docs_in_node_modules",
+      "target": "agents_nextjs_breaking_changes",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 4",
+      "weight": 1.0
+    },
+    {
+      "source": "security_secrets_detection",
+      "target": "security_static_analysis",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.82,
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 8-24",
+      "weight": 1.0
+    },
+    {
+      "source": "security_static_analysis",
+      "target": "security_infrastructure_audit",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.78,
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 15-31",
+      "weight": 1.0
+    },
+    {
+      "source": "security_console_log_issue",
+      "target": "security_static_analysis",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 19-21",
+      "weight": 1.0
+    },
+    {
+      "source": "security_unchecked_account_issue",
+      "target": "security_static_analysis",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 22-24",
+      "weight": 1.0
+    },
+    {
+      "source": "public_vercel_logo",
+      "target": "public_nextjs_logo",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "frontend/public/",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_globe_icon",
+      "target": "readme_dev_server",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.78,
+      "source_file": "frontend/public/globe.svg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_window_icon",
+      "target": "readme_app_page_entry",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.72,
+      "source_file": "frontend/public/window.svg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agents_nextjs_breaking_changes",
+      "target": "readme_nextjs_framework",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.88,
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 2-4",
+      "weight": 1.0
+    },
+    {
+      "source": "graph_report_deployment",
+      "target": "readme_create_next_app_cli",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "weight": 1.0
+    },
+    {
+      "source": "graph_report_deployment",
+      "target": "readme_dev_server",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "weight": 1.0
+    },
+    {
+      "source": "graph_report_deployment",
+      "target": "readme_app_page_entry",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "weight": 1.0
+    },
+    {
+      "source": "graph_report_deployment",
+      "target": "readme_vercel_deployment",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "nextjs_setup_deployment_flow",
+      "label": "Next.js Frontend Project Setup and Deployment",
+      "nodes": [
+        "readme_nextjs_framework",
+        "readme_create_next_app_cli",
+        "readme_dev_server",
+        "readme_app_page_entry",
+        "readme_vercel_deployment"
+      ],
+      "relation": "shared_workflow",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md"
+    },
+    {
+      "id": "security_audit_framework",
+      "label": "Comprehensive Security Audit Process",
+      "nodes": [
+        "security_secrets_detection",
+        "security_static_analysis",
+        "security_infrastructure_audit"
+      ],
+      "relation": "shared_process",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "security-artifacts/report.md"
+    },
+    {
+      "id": "nextjs_breaking_changes_mitigation",
+      "label": "Next.js Version Breaking Changes Guidance",
+      "nodes": [
+        "agents_nextjs_breaking_changes",
+        "agents_modified_apis_conventions",
+        "agents_docs_in_node_modules",
+        "readme_nextjs_framework"
+      ],
+      "relation": "shared_concern",
+      "confidence": "INFERRED",
+      "confidence_score": 0.81,
+      "source_file": "frontend/AGENTS.md"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

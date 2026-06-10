@@ -1,0 +1,496 @@
+{
+  "nodes": [
+    {
+      "id": "readme_nextjs_framework",
+      "label": "Next.js Framework",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_create_next_app_cli",
+      "label": "create-next-app CLI Tool",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_dev_server",
+      "label": "Development Server",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 5-14",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_app_page_entry",
+      "label": "app/page.tsx Entry Point",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 19",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_geist_font",
+      "label": "Geist Font Family",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 21",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_nextfont_optimization",
+      "label": "next/font Optimization Module",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 21",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_vercel_deployment",
+      "label": "Vercel Deployment Platform",
+      "file_type": "document",
+      "source_file": "frontend/README.md",
+      "source_location": "line 32-36",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agents_nextjs_breaking_changes",
+      "label": "Breaking Changes in Next.js Version",
+      "file_type": "document",
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 2-4",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agents_modified_apis_conventions",
+      "label": "Modified APIs and Conventions",
+      "file_type": "document",
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agents_docs_in_node_modules",
+      "label": "Documentation in node_modules/next/dist/docs/",
+      "file_type": "document",
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 4",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_secrets_detection",
+      "label": "Secrets Detection (Gitleaks)",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 8-12",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_static_analysis",
+      "label": "Static Analysis & Bad Patterns (Semgrep)",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 15-24",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_infrastructure_audit",
+      "label": "Infrastructure as Code Audit (Checkov)",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 28-31",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_console_log_issue",
+      "label": "Console.log in Production Code Issue",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 19-21",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "security_unchecked_account_issue",
+      "label": "UncheckedAccount in Anchor Issue",
+      "file_type": "document",
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 22-24",
+      "source_url": null,
+      "captured_at": "2026-05-10",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_file_icon",
+      "label": "Document File Icon",
+      "file_type": "image",
+      "source_file": "frontend/public/file.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_vercel_logo",
+      "label": "Vercel Logo",
+      "file_type": "image",
+      "source_file": "frontend/public/vercel.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_nextjs_logo",
+      "label": "Next.js Logo/Wordmark",
+      "file_type": "image",
+      "source_file": "frontend/public/next.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_globe_icon",
+      "label": "Globe/Network Icon",
+      "file_type": "image",
+      "source_file": "frontend/public/globe.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_window_icon",
+      "label": "Browser/Window UI Icon",
+      "file_type": "image",
+      "source_file": "frontend/public/window.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_report_nextjs_core",
+      "label": "Next.js Core Architecture",
+      "file_type": "document",
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 12",
+      "source_url": null,
+      "captured_at": "2026-05-23",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_report_ui_components",
+      "label": "UI Components Community",
+      "file_type": "document",
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 13",
+      "source_url": null,
+      "captured_at": "2026-05-23",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_report_layout_system",
+      "label": "Layout System",
+      "file_type": "document",
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 14",
+      "source_url": null,
+      "captured_at": "2026-05-23",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_report_deployment",
+      "label": "Next.js Frontend Project Setup and Deployment",
+      "file_type": "document",
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "source_url": null,
+      "captured_at": "2026-05-23",
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "readme_create_next_app_cli",
+      "target": "readme_nextjs_framework",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/README.md",
+      "source_location": "line 1",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_dev_server",
+      "target": "readme_app_page_entry",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/README.md",
+      "source_location": "line 5-19",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_nextfont_optimization",
+      "target": "readme_geist_font",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/README.md",
+      "source_location": "line 21",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_nextjs_framework",
+      "target": "readme_vercel_deployment",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/README.md",
+      "source_location": "line 32",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_modified_apis_conventions",
+      "target": "agents_nextjs_breaking_changes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 3-4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_docs_in_node_modules",
+      "target": "agents_nextjs_breaking_changes",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 4",
+      "weight": 1.0
+    },
+    {
+      "source": "security_secrets_detection",
+      "target": "security_static_analysis",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.82,
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 8-24",
+      "weight": 1.0
+    },
+    {
+      "source": "security_static_analysis",
+      "target": "security_infrastructure_audit",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.78,
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 15-31",
+      "weight": 1.0
+    },
+    {
+      "source": "security_console_log_issue",
+      "target": "security_static_analysis",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 19-21",
+      "weight": 1.0
+    },
+    {
+      "source": "security_unchecked_account_issue",
+      "target": "security_static_analysis",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "security-artifacts/report.md",
+      "source_location": "line 22-24",
+      "weight": 1.0
+    },
+    {
+      "source": "public_vercel_logo",
+      "target": "public_nextjs_logo",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "frontend/public/",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_globe_icon",
+      "target": "readme_dev_server",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.78,
+      "source_file": "frontend/public/globe.svg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_window_icon",
+      "target": "readme_app_page_entry",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.72,
+      "source_file": "frontend/public/window.svg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agents_nextjs_breaking_changes",
+      "target": "readme_nextjs_framework",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.88,
+      "source_file": "frontend/AGENTS.md",
+      "source_location": "line 2-4",
+      "weight": 1.0
+    },
+    {
+      "source": "graph_report_deployment",
+      "target": "readme_create_next_app_cli",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "weight": 1.0
+    },
+    {
+      "source": "graph_report_deployment",
+      "target": "readme_dev_server",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "weight": 1.0
+    },
+    {
+      "source": "graph_report_deployment",
+      "target": "readme_app_page_entry",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "weight": 1.0
+    },
+    {
+      "source": "graph_report_deployment",
+      "target": "readme_vercel_deployment",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md",
+      "source_location": "line 64",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "nextjs_setup_deployment_flow",
+      "label": "Next.js Frontend Project Setup and Deployment",
+      "nodes": [
+        "readme_nextjs_framework",
+        "readme_create_next_app_cli",
+        "readme_dev_server",
+        "readme_app_page_entry",
+        "readme_vercel_deployment"
+      ],
+      "relation": "shared_workflow",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "frontend/graphify-out/GRAPH_REPORT.md"
+    },
+    {
+      "id": "security_audit_framework",
+      "label": "Comprehensive Security Audit Process",
+      "nodes": [
+        "security_secrets_detection",
+        "security_static_analysis",
+        "security_infrastructure_audit"
+      ],
+      "relation": "shared_process",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "security-artifacts/report.md"
+    },
+    {
+      "id": "nextjs_breaking_changes_mitigation",
+      "label": "Next.js Version Breaking Changes Guidance",
+      "nodes": [
+        "agents_nextjs_breaking_changes",
+        "agents_modified_apis_conventions",
+        "agents_docs_in_node_modules",
+        "readme_nextjs_framework"
+      ],
+      "relation": "shared_concern",
+      "confidence": "INFERRED",
+      "confidence_score": 0.81,
+      "source_file": "frontend/AGENTS.md"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
